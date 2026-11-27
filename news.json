@@ -1,0 +1,310 @@
+{
+ "briefs": [
+  [
+   "Saudi coalition",
+   "intercepts drones and missiles over Riyadh and Jeddah",
+   "Riyadh"
+  ],
+  [
+   "Iran",
+   "says Israel is trying to deceive the US into war",
+   "Tehran"
+  ],
+  [
+   "China",
+   "criticises the US over the Huawei conviction",
+   "Beijing"
+  ],
+  [
+   "Italy",
+   "rebukes Kyiv over ship attacks in Libyan waters",
+   "Rome"
+  ],
+  [
+   "Zelensky",
+   "rejects Lukashenko's offer of talks in Moscow",
+   "Kyiv"
+  ],
+  [
+   "Merz",
+   "defends Ukraine aid, says Russia is a rising threat",
+   "Berlin"
+  ],
+  [
+   "Kushner",
+   "warns of a potential Ukraine escalation",
+   "Washington"
+  ],
+  [
+   "Kyiv",
+   "says Russia has lost 1.6m troops since 2022",
+   "General Staff"
+  ],
+  [
+   "Myanmar",
+   "rejects parts of the ICJ genocide ruling",
+   "Naypyidaw"
+  ],
+  [
+   "Guinea-Bissau",
+   "military rulers delay elections to 2028",
+   "Bissau"
+  ],
+  [
+   "Abrego Garcia",
+   "lands in Spain after his US case is dismissed",
+   "AP"
+  ],
+  [
+   "ECB",
+   "Spain's Hernandez de Cos picked as new chief",
+   "Madrid"
+  ],
+  [
+   "Bank of Korea",
+   "raises rates to 3.25%",
+   "Seoul"
+  ],
+  [
+   "FCC",
+   "clears SpaceX's plan for one million satellites",
+   "Washington"
+  ],
+  [
+   "ESA",
+   "images the stadium-size crater left by DART",
+   "ESA"
+  ],
+  [
+   "EPA",
+   "finds no airborne lead in Iowa after blast",
+   "EPA"
+  ],
+  [
+   "Andy Taylor",
+   "Duran Duran guitarist dies at 65",
+   "BBC"
+  ],
+  [
+   "NFL",
+   "Bears beat Lions 39-35; Eagles top Cowboys 39-38",
+   "NFL"
+  ],
+  [
+   "Australia",
+   "island wildfires raze homes and displace wildlife",
+   "NST"
+  ],
+  [
+   "Duterte",
+   "families await justice ahead of ICC trial",
+   "Manila"
+  ],
+  [
+   "Hong Kong",
+   "warns against 'disorder' on fire anniversary",
+   "Hong Kong"
+  ],
+  [
+   "India",
+   "urges the US to resolve the tariff dispute",
+   "New Delhi"
+  ],
+  [
+   "NASA",
+   "space crops and new Hubble images",
+   "NASA"
+  ]
+ ],
+ "date_line": "Thursday 26 November 2026",
+ "datecheck": "Every story above happened, or was first reported, on Thu 26 Nov 2026 (UTC). Left out as other days' news: Cairo tanker fire (Wed 25 Nov) · Huawei verdict (Tue 24 Nov) · Shenzhou-24 launch (Wed 25 Nov) · Macy's parade postponement (Wed 25 Nov).",
+ "kicker_right": "36 DATED STORIES · 7 REGIONS · LATE EDITION",
+ "leads": [
+  {
+   "body": "Iran claims a supertanker was mined near Khasab; Britain reports a blast off Dubai.",
+   "headline": "IRGC claims supertanker mined at Hormuz",
+   "loc": "STRAIT OF HORMUZ · ENERGY",
+   "n": 1,
+   "scene": "tanker",
+   "src": "IRGC · Reuters",
+   "stat": "2M BARRELS",
+   "status": "CLAIM"
+  },
+  {
+   "body": "Missiles and 113 drones hit cities overnight; a Kyiv mall is struck, 7 wounded.",
+   "headline": "Russian missiles hit Kyiv mall, 3 dead",
+   "loc": "KYIV · UKRAINE WAR",
+   "n": 2,
+   "scene": "tower",
+   "src": "Reuters · AP",
+   "stat": "113 DRONES",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Washington proposes tariffs on 14 economies, China capped at 20%; allies push back.",
+   "headline": "US proposes tariffs on 14 economies",
+   "loc": "WASHINGTON · TRADE",
+   "n": 3,
+   "scene": "chart",
+   "src": "Dow Jones · Reuters",
+   "stat": "CHINA CAP 20%",
+   "status": "OFFICIAL"
+  }
+ ],
+ "legend": "CONFIRMED 2+ outlets · OFFICIAL on the record · REPORTED one outlet · CLAIM one side's account — Times UTC · Scenes drawn in code, not photos · Sources: Reuters, AP, BBC, CNN, Dow Jones, Al Jazeera, NY Times",
+ "mediums": [
+  {
+   "body": "Third straight night of strikes despite the year-old ceasefire.",
+   "headline": "Israeli strikes kill 9 in Deir al-Balah",
+   "loc": "GAZA · WAR",
+   "n": 4,
+   "scene": "flame",
+   "src": "Al Jazeera",
+   "stat": "9 DEAD",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Two Italian technicians die in an attack blamed on Iranian drones.",
+   "headline": "Attack in Kuwait kills two technicians",
+   "loc": "KUWAIT · SECURITY",
+   "n": 5,
+   "scene": "shield",
+   "src": "Reuters",
+   "stat": "2 DEAD",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Holiday storm knocks out power and delays 2,000+ flights.",
+   "headline": "Storm leaves 900,000 without power",
+   "loc": "US EAST COAST · WEATHER",
+   "n": 6,
+   "scene": "storm",
+   "src": "AP",
+   "stat": "900K OUT",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Revised up 0.9 points from the advance estimate.",
+   "headline": "US Q3 GDP revised up to 4.3%",
+   "loc": "WASHINGTON · ECONOMY",
+   "n": 7,
+   "scene": "chart",
+   "src": "BEA",
+   "stat": "GDP +4.3%",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "Thirteen dead, 13 missing 100m underground after heavy rain.",
+   "headline": "Mine flood kills 13 in Indonesia",
+   "loc": "BOGOR · DISASTER",
+   "n": 8,
+   "scene": "mine",
+   "src": "AP",
+   "stat": "13 DEAD",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Lowest since 1997 outside the pandemic years.",
+   "headline": "UK net migration falls to 77,000",
+   "loc": "LONDON · MIGRATION",
+   "n": 9,
+   "scene": "flag",
+   "src": "ONS",
+   "stat": "77,000",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "Pair held over a late-March plot to attack synagogues.",
+   "headline": "Germany holds two over synagogue plot",
+   "loc": "COLOGNE · SECURITY",
+   "n": 10,
+   "scene": "gavel",
+   "src": "AP",
+   "stat": "2 HELD",
+   "status": "REPORTED"
+  },
+  {
+   "body": "Joint order for the Swedish combat vehicle.",
+   "headline": "Five nations buy 430 CV90 vehicles",
+   "loc": "EUROPE · DEFENCE",
+   "n": 11,
+   "scene": "truck",
+   "src": "Reuters",
+   "stat": "430 CV90s",
+   "status": "CONFIRMED"
+  },
+  {
+   "body": "Kim tours nuclear plants and vows more arms.",
+   "headline": "Kim vows 'irreversible' nuclear buildup",
+   "loc": "PYONGYANG · NUCLEAR",
+   "n": 12,
+   "scene": "rocket",
+   "src": "KCNA · AP",
+   "stat": "MORE ARMS",
+   "status": "OFFICIAL"
+  },
+  {
+   "body": "Projectile strikes Jizan port on the Red Sea coast.",
+   "headline": "Houthis strike Saudi port of Jizan",
+   "loc": "RED SEA · SECURITY",
+   "n": 13,
+   "scene": "ship",
+   "src": "Riyadh",
+   "stat": "JIZAN HIT",
+   "status": "REPORTED"
+  }
+ ],
+ "regions": [
+  [
+   "EUROPE",
+   10
+  ],
+  [
+   "MIDDLE EAST",
+   6
+  ],
+  [
+   "EAST ASIA",
+   8
+  ],
+  [
+   "N. AMERICA",
+   8
+  ],
+  [
+   "AFRICA",
+   1
+  ],
+  [
+   "OCEANIA",
+   1
+  ],
+  [
+   "WORLD",
+   2
+  ]
+ ],
+ "subhead": "IRGC claims supertanker mined at Hormuz · Russian missiles hit Kyiv mall · US proposes tariffs on 14 economies",
+ "timeline": [
+  [
+   "MORNING",
+   "Kyiv mall hit"
+  ],
+  [
+   "MIDDAY",
+   "US tariffs"
+  ],
+  [
+   "AFTERNOON",
+   "GDP +4.3%"
+  ],
+  [
+   "EVENING",
+   "Storm outage"
+  ],
+  [
+   "NIGHT",
+   "Gaza strikes"
+  ]
+ ]
+}
