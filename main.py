@@ -27,6 +27,8 @@ def main() -> None:
     dest = out_dir / "entry.png"
     shutil.copyfile(src, dest)
     digest = hashlib.sha256(dest.read_bytes()).hexdigest()
+    if digest != hashlib.sha256(src.read_bytes()).hexdigest():
+        raise SystemExit("copy mismatch: output differs from entry.png")
     print(f"entry.png written: {dest} ({dest.stat().st_size} bytes, sha256 {digest})")
 
 
